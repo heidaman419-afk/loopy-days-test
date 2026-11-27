@@ -1,7 +1,7 @@
 // Loopy Days service worker: caches every app file so the app opens with no signal.
 // Bump VERSION whenever any file changes; the old cache is removed on activate.
 
-const VERSION = 'ldtest-v19';      // TEST BUILD cache name (live app uses loopy-days-*) // keep equal to APP_VERSION in js/version.js
+const VERSION = 'ldtest-v20';      // TEST BUILD cache name (live app uses loopy-days-*) // keep equal to APP_VERSION in js/version.js
 
 const FILES = [
   './',
@@ -53,8 +53,16 @@ const FILES = [
   './js/screens/settings.js',
   // Feature 6: patterns
   './css/patterns.css',
+  './css/charts.css',
   './js/data/patterns.js',
   './js/patterns/guide-math.js',
+  './js/patterns/chart-symbols.js',
+  './js/patterns/chart-rows.js',
+  './js/patterns/chart-guide.js',
+  './js/patterns/chart-grid.js',
+  './js/patterns/chart-legend.js',
+  './js/patterns/chart-legend-text.js',
+  './js/patterns/chart-read.js',
   './js/patterns/parse-guide.js',
   './js/patterns/parse-lines.js',
   './js/patterns/parse-meta.js',
@@ -70,6 +78,7 @@ const FILES = [
   './js/screens/guide-editor.js',
   './js/screens/guide-follow.js',
   './js/screens/pdf-viewer.js',
+  './js/screens/charts.js',
   // Mozilla pdf.js (vendor, unmodified)
   './vendor/pdfjs/pdf.mjs',
   './vendor/pdfjs/pdf.worker.mjs',
